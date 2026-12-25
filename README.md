@@ -1,5 +1,7 @@
 # Emoji Isles: The Long Way Home
 
+[![Emoji Isles: The Long Way Home](share.png)](https://anttiluode.github.io/LongWayHome8/)
+
 **[Play it in your browser](https://anttiluode.github.io/LongWayHome8/)**
 
 Or keep a copy: press the green **Code** button, **Download ZIP**, unpack it, and double-click `index.html`. Nothing to install, and the copy works without the internet. Best with the sound on.
