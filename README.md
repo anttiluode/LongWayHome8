@@ -1,6 +1,8 @@
 # Emoji Isles: The Long Way Home
 
-To play: press the green **Code** button, **Download ZIP**, unpack it, and double-click `index.html`. Nothing to install, works without the internet. Best with the sound on.
+**[Play it in your browser](https://anttiluode.github.io/LongWayHome8/)**
+
+Or keep a copy: press the green **Code** button, **Download ZIP**, unpack it, and double-click `index.html`. Nothing to install, and the copy works without the internet. Best with the sound on.
 
 Alice and Bob wrote to each other for years. This little round world is made of what they wrote. You are one of the messages. While you walk they are still writing, and what they send comes slowly down out of the sky and stays where it lands.
 
