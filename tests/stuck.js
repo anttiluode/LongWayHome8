@@ -1,0 +1,7 @@
+// node tests/stuck.js : players who don't get it. Crumb should speak up, a few times and no more
+const { create, V } = require("../js/world.js"), S = require("../js/story.js"), assert = require("assert");
+const run = (set, play, sec) => { const W = create(); W.me.friends = ["mouse", "balloon"]; W.me.q = { bob98: 1, intro: 1 }; set(W, W.me, W.P); W.P.h = W.floor(W.P.n); const out = []; for (let t = 0; t < sec; t += 0.05) { W.step(0.05, play(W, t) || {}); for (const e of W.ev.splice(0)) if (e.t === "help") out.push([Math.round(t), e.k, e.text]); } return out; };
+const show = (name, l, k) => { console.log(name); for (const x of l) console.log(`  ${x[0]} s: ${x[2]}`); assert.equal(l.filter((x) => x[1] === k).length, S.HELP[k].length, name); };
+show("walks round the big hearts and never bounces", run((W, m, P) => { m.ch = 2; m.q.bench05 = 1; P.n = V.step(W.SPOT.paint, V.any(W.SPOT.paint), 9); }, (W, t) => { W.P.c = V.turn(V.toward(W.P.n, W.SPOT.paint), W.P.n, 1.5); return { y: 0.5 }; }, 300), "climb");
+show("stands and watches the fox", run((W, m, P) => { m.ch = 1; P.n = V.step(W.beast("fox").n, V.any(P.n), 5); }, (W, t) => { const b = W.beast("fox"); if (V.dist(b.n, W.P.n) < 7) return {}; W.P.c = V.toward(W.P.n, b.n); return { y: 0.6 }; }, 200), "chase");
+show("keeps trying to cross the quiet", run((W, m, P) => { m.ch = 8; m.walk = 1; m.friends.push("heart"); m.q = { bob98: 1, bob26: 1, heart1: 1, drafted: 1 }; P.n = W.place(0.84, 0); }, (W) => { W.P.c = W.ahead(W.P.n); return { y: 1 }; }, 200), "back");

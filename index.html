@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Emoji Isles: The Long Way Home</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🙂</text></svg>"></head>
+<body>
+<canvas id="gl"></canvas>
+<div id="menu"><h1>Emoji Isles</h1><p class="sub">The Long Way Home</p><p id="pitch">Some messages take a while to arrive.</p><button id="go" class="big">Play</button><button id="load" class="plain" hidden>Load a saved game</button><button id="fresh" class="plain" hidden>Start again from the beginning</button><p class="keys">Walk <b>W A S D</b> or arrows · Look: <b>drag</b> · Jump <b>Space</b> · Talk <b>E</b><br>Hint <b>H</b> · Map <b>Q</b> · Friends <b>Tab</b> · Sound <b>M</b> · Music <b>N</b></p></div>
+<div id="hud" hidden>
+  <div id="stats"><span id="year"></span><span id="purse"></span></div>
+  <div id="goal"><b id="arrow">➤</b><span id="gtext"></span></div>
+  <div id="btns"><button id="b-save" aria-label="Save or load">Save<span> / Load</span></button><button id="b-hint" aria-label="Hint">?</button><button id="b-map">Map</button><button id="b-friends">Friends</button><button id="b-music" aria-label="Music">🎵</button><button id="b-sound" aria-label="Sound">🔈</button></div>
+  <div id="toasts"></div><div id="prompt" hidden></div>
+  <div id="stick"><i></i></div><button id="t-jump" class="t">⬆️</button><button id="t-act" class="t">💬</button>
+</div>
+<div id="bubbles"></div><div id="memory"></div><div id="place"><b></b><span></span></div><div id="letter"></div><div id="caption"></div>
+<div id="talk" hidden><div id="t-face"></div><div><b id="t-who"></b><p id="t-say"></p><div id="t-opts"></div></div></div>
+<div id="black"></div>
+<div id="intro" hidden><span></span></div>
+<div id="phones" hidden><p id="ph-cap"></p><div class="room her"><div class="who">👵<i>🫖</i></div><div class="phone"><b>Bob</b><div class="msgs"></div></div></div><div class="room him"><div class="phone"><b>Alice</b><div class="msgs"></div></div><div class="who">👴<i>☕</i></div></div></div>
+<div id="card" hidden></div>
+<div id="credits" hidden><div></div></div>
+<div id="panel" hidden><div id="sheet"></div></div>
+<script src="lib/three.min.js"></script><script src="js/story.js"></script><script src="js/world.js"></script><script src="js/models.js"></script><script src="js/music.js"></script><script src="js/look.js"></script><script src="js/game.js"></script>
+</body></html>
